@@ -238,6 +238,7 @@
                                     android:layout_height="wrap_content"
                                     android:layout_marginStart="@dimen/dimen16dp"
                                     android:textColor="?attr/primaryTextColor"
+                                    android:autoLink="web"
                                     android:text="@string/websiteText"
                                     android:textSize="@dimen/dimen14sp" />
 
