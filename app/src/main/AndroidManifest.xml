@@ -192,6 +192,9 @@
                 <data android:host="code.obermui.de"/>
                 <data android:host="git.fsfe.org"/>
                 <data android:host="opendev.org"/>
+                <data android:host="tvoygit.tu"/>
+                <data android:host="git.org.ru"/>
+                <data android:host="altlinux.space"/>
             </intent-filter>
         </activity>
     </application>
